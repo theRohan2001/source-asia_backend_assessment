@@ -14,6 +14,8 @@ cmd/
 
 ## Running
 
+### Clone this repository first.
+
 ### Part 1 — Rate-limit API
 
 ```bash
